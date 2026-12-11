@@ -157,7 +157,7 @@ const Home = () => {
         </Heading>
         <BioSection>
           <BioYear>2026.8</BioYear>
-          One paper accepted to <b>SIGGRAPH Asia 2026</b>!
+          <Link as={NextLink} href="/publications/mloperator" scroll={false}>One paper</Link> accepted to <b>SIGGRAPH Asia 2026</b>!
         </BioSection>
         <BioSection>
           <BioYear>2026.2</BioYear>
