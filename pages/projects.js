@@ -103,7 +103,7 @@ const Projects = () => (
         <Section>
           <PubGridItem
             id="spatialhashing"
-            title= "Spatial Hasing collision detection"
+            title= "Spatial Hashing collision detection"
             thumbnail={thumbSpatialHashing}
             project_page="none"
             // author="none"

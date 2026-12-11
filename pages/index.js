@@ -107,10 +107,6 @@ const Home = () => {
         </Paragraph>
 
 
-        <Text color="red.400" fontWeight="bold" mt={4}>
-          📢 I am actively seeking internship opportunities for 2027 Summer!
-        </Text>
-
 
         <Heading as="h3" variant="section-title" mt={10}>
           Research Keywords
@@ -194,7 +190,7 @@ const Home = () => {
           </Box>
           <BioSection mb={0}>
             <BioYear>2024.9 - present</BioYear>
-            Ph.D. in Computer Scienses, UW-Madison
+            Ph.D. in Computer Sciences, UW-Madison
           </BioSection>
         </Box>
         <Box display="flex" alignItems="center" mb={4}>

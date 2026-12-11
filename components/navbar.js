@@ -87,10 +87,9 @@ const Navbar = props => {
             Posts
           </LinkItem>
 
-          {/* <LinkItem href="https://uses.craftz.dog/">Uses</LinkItem> */}
           <LinkItem
             target="_blank"
-            href="https://github.com/craftzdog/craftzdog-homepage"
+            href="https://github.com/JaeHyunLee94/website-new"
             path={path}
             display="inline-flex"
             alignItems="center"
@@ -117,21 +116,19 @@ const Navbar = props => {
                 <MenuItem as={MenuLink} href="/">
                   About
                 </MenuItem>
-                <MenuItem as={MenuLink} href="/works">
-                  Works
+                <MenuItem as={MenuLink} href="/publications">
+                  Publications
                 </MenuItem>
-                <MenuItem as={MenuLink} href="https://store.craftz.dog/">
-                  Wallpapers
+                <MenuItem as={MenuLink} href="/projects">
+                  Projects
                 </MenuItem>
                 <MenuItem as={MenuLink} href="/posts">
                   Posts
                 </MenuItem>
-                <MenuItem as={MenuLink} href="https://uses.craftz.dog/">
-                  Uses
-                </MenuItem>
                 <MenuItem
                   as={Link}
-                  href="https://github.com/craftzdog/craftzdog-homepage"
+                  href="https://github.com/JaeHyunLee94/website-new"
+                  target="_blank"
                 >
                   View Source
                 </MenuItem>
