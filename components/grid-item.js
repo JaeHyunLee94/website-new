@@ -36,7 +36,7 @@ export const GridItem = ({ children, href, title, thumbnail }) => (
   </Box>
 )
 
-export const PubGridItem = ({ title, thumbnail, journal, author, project_page, paper, paper_lowres, video, code, supp, bibtex }) => {
+export const PubGridItem = ({ title, thumbnail, journal, author, project_page, paper, paper_lowres, doi, video, code, supp, bibtex }) => {
   const isVideo = thumbnail && (thumbnail.endsWith('.mp4') || thumbnail.endsWith('.webm'))
 
   return (
@@ -81,6 +81,7 @@ export const PubGridItem = ({ title, thumbnail, journal, author, project_page, p
             make_link(`${project_page}`, "project page"),
             make_link(`${paper}`, "paper"),
             paper_lowres ? make_link(`${paper_lowres}`, "paper (low res)") : null,
+            doi ? make_link(`${doi}`, "doi") : null,
             make_link(`${video}`, "video"),
             supp ? make_link(`${supp}`, "supplement") : null,
             make_link(`${code}`, "code"),

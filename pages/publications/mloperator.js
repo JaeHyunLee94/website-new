@@ -65,6 +65,7 @@ const MLOperator = () => (
           <Box display="flex" gap={3} flexWrap="wrap" justifyContent="center">
             <LinkBtn href="/papers/mloperator/paper.pdf">[paper]</LinkBtn>
             <LinkBtn href="/papers/mloperator/paper_lowres.pdf">[paper (low res)]</LinkBtn>
+            <LinkBtn href="https://dl.acm.org/doi/10.1145/3829340.3842319">[doi]</LinkBtn>
             <LinkBtn href="/papers/mloperator/supplementary_material.pdf">[supplement]</LinkBtn>
           </Box>
         </Box>

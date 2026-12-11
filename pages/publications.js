@@ -33,6 +33,7 @@ const Publications = () => (
             project_page="/publications/mloperator"
             paper="/papers/mloperator/paper.pdf"
             paper_lowres="/papers/mloperator/paper_lowres.pdf"
+            doi="https://dl.acm.org/doi/10.1145/3829340.3842319"
             video="/videos/mloperator_supp.mp4"
             code="none"
             supp="/papers/mloperator/supplementary_material.pdf"
